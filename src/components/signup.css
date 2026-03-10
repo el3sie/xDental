@@ -1,0 +1,13 @@
+.divider {
+  display: flex;
+  align-items: center;
+  width: 54%;
+}
+.divider::before,
+.divider::after {
+  flex: 1;
+  content: '';
+  padding: 3px;
+  border-bottom: 1px solid black;
+  margin: 5px;
+}
